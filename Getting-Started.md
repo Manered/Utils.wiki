@@ -1,5 +1,3 @@
-# Yet Another Manered Utility (YAML)
-
 Yet Another Manered Utility (YAML) is a library providing useful utilities for Bukkit/Spigot plugin development.
 
 ## Getting Started
