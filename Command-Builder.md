@@ -10,10 +10,10 @@ _PS. I lied when I named the class CommandBuilder. I'm likely gonna change this 
 ```java
 public class ExamplePlugin extends JavaPlugin, CommandBuilder {
 
-  @Override
-  public void onEnable() {
-    getCommand("mycommand").setExecutor(new MyCommand());
-  }
+    @Override
+    public void onEnable() {
+        getCommand("mycommand").setExecutor(new MyCommand());
+    }
 
 }
 ```
