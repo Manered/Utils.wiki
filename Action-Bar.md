@@ -39,7 +39,7 @@ ActionBarUtils.sendFor(delay, period, plugin, player, "Hello!");
 
 | Method | Description |
 | :--- | :--- |
-| ` send(Player player, String text)                                            ` | Sends an action bar text to a specific player. |
-| ` sendAll(Plugin plugin, String text)                                         ` | Sends an action bar text to all online players. |
-| ` sendFor(long delay, long period, Plugin plugin, Player player, String text) ` | Sends an action bar text periodically to a specific player. |
-| ` sendAsync(Plugin plugin, Player player, String text)                        ` | Sends an action bar text to a specific player asynchronously. |
+| `send(Player player, String text)` | Sends an action bar text to a specific player. |
+| `sendAll(Plugin plugin, String text)` | Sends an action bar text to all online players. |
+| `sendFor(long delay, long period, Plugin plugin, Player player, String text)` | Sends an action bar text periodically to a specific player. |
+| `sendAsync(Plugin plugin, Player player, String text)` | Sends an action bar text to a specific player asynchronously. |
