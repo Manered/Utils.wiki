@@ -9,6 +9,8 @@ This time we're going over 2 classes instead of just one per wiki page
 
 The main difference with these 2 classes is that one uses a builder structure, the other one doesn't.
 
+***
+
 The `PlaceholderBuilder` and `PlaceholderUtils` class provide alternatives of string concatenation.
 
 **Usage Examples:**
