@@ -58,4 +58,20 @@ If you're using Gradle do the following:
 > }
 > ```
 
+3. After you've done that add the following code to your main (with the onEnable() and onDisable() methods) plugin class:
+> Example:
+> ```java
+> package dev.manere.example;
+> 
+> import dev.manere.utils.library.Utils;
+> 
+> public final class ExamplePlugin {
+>     public static Utils yamlLib;
+> 
+>     @Override
+>     public void onEnable() {
+>         yamlLib = new Utils(this);
+>     }
+> }
+> ```
 
