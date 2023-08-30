@@ -7,13 +7,13 @@ The `ItemBuilder.java` class is used for building customized Item Stacks and pro
 **Usage Examples:**
 ```java
 ItemStack customItem = new ItemBuilder(Material.DIAMOND_SWORD)
-            .setName("Legendary Sword")
-            .addEnchant(Enchantment.DAMAGE_ALL, 5)
-            .setLore("A sword of immense power.", "Said to be forged by the gods.")
-            .addFlag(ItemFlag.HIDE_ENCHANTS)
-            .setUnbreakable()
-            .setCustomModelData(123)
-            .build();
+    .setName("Legendary Sword")
+    .addEnchant(Enchantment.DAMAGE_ALL, 5)
+    .setLore("A sword of immense power.", "Said to be forged by the gods.")
+    .addFlag(ItemFlag.HIDE_ENCHANTS)
+    .setUnbreakable()
+    .setCustomModelData(123)
+    .build();
 
 player.getInventory().addItem(customItem);
 ```
