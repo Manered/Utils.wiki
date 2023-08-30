@@ -11,7 +11,7 @@ The main difference with these 2 classes is that one uses a builder structure, t
 
 ***
 
-The `PlaceholderBuilder` and `PlaceholderUtils` class provide alternatives of string concatenation.
+The `PlaceholderBuilder` and `PlaceholderUtils` classes provide alternatives of string concatenation.
 
 **Usage Examples:**
 ```java
