@@ -8,7 +8,7 @@ _PS. I lied when I named the class CommandBuilder. I'm likely gonna change this 
 
 **Usage Examples:**
 ```java
-public class ExamplePlugin extends JavaPlugin, CommandBuilder {
+public class ExamplePlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
