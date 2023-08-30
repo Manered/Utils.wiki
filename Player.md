@@ -63,7 +63,7 @@ PlayerUtils.chat(player, text);
 **All methods:**
 
 Method | Description
-:---   | :---
+:--- | :---
 `reset(Player player)` | Resets various attributes and states of the given player to default values.
 `clearChat(Player player, int count)` | Clears the chat for the given player by sending empty messages.
 `hide(Plugin plugin, Player player)` | Hides the target player from all other online players.
