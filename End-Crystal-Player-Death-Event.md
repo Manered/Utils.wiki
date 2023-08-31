@@ -7,7 +7,7 @@
 
 The `PlayerDeathByPlayerWithCrystalEvent` class represents an event that occurs when a player is killed by another player using an end crystal.
 
-**Usages Examples:**
+**Usage Examples:**
 ```java
 public class ExampleEvent extends JavaPlugin implements Listener {
 
