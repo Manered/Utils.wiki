@@ -1,6 +1,6 @@
 **Information:**
 
-- Packages `dev.manere.text.*`, `dev.manere.text.color`, `dev.manere.text.font`
+- Packages `dev.manere.utils.text.*`, `dev.manere.utils.text.color`, `dev.manere.utils.text.font`
 - Classes `ColorUtils.java`, `SmallFontConverter.java`
 
 ***
