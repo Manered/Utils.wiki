@@ -47,5 +47,4 @@ Method | Description
 :-- | :--
 `colorOld(String text)` | Translates the color codes in a string to the appropriate format for display.
 `colorHex(String text)` | Translates hexadecimal color code placeholders in the input string to actual ChatColor values.
-`colorOld(String... lore)` | Translates an array of strings containing color codes to the appropriate format for display.
 `color(String text)` | Replaces color code placeholders in the input string with actual ChatColor values. Also translates standard Minecraft color codes.
