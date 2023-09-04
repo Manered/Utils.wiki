@@ -10,23 +10,15 @@ The `CustomFileUtils` class is a utility class for managing custom configuration
 **Usage Examples:**
 
 ```java
-// Initialize the custom config 
-dataConfig = new CustomFileUtils(plugin, player.getUniqueId() + "_home.yml"); // For example: 4ad4c78c-d4a4-4d25-91cf-4f001efc46c0_home.yml
-        
-// Get a config value
-String name = dataConfig.getValue("home_name"); 
+CustomFileUtils dataConfig = new CustomFileUtils(this, player.getUniqueId() + "_home.yml")
+    .setValue("location", player.getLocation())
+    .setValue("name", "<#0e73cc>Home 1");
 
-// Set a config value
-dataConfig.setValue("location", player.getLocation());
-
-// Save config
-dataConfig.saveConfig();
-        
-// Reload config
+dataConfig.saveConfigAsync();
 dataConfig.reloadConfig();
-        
-// Get entire config as map
-Map<String, Object> data = dataConfig.getConfigAsMap();
+
+String formattedHomeName = (String) dataConfig.getValue("home_name");
+String homeName = ChatColor.stripColor(formattedHomeName);
 ```
 
 **All Methods:**
